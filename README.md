@@ -12,5 +12,3 @@ This tree contains documentation and metadata only. Bring your own supported cop
 
 - [erinxocon/gitaroo-man-native](https://github.com/erinxocon/gitaroo-man-native)
 - [HikikoMarmy/Piko-Runtime](https://github.com/HikikoMarmy/Piko-Runtime)
-
-We welcome cooperation with existing projects. A project row does not reserve a game or confer exclusive ownership.
